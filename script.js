@@ -1,13 +1,10 @@
 let form = document.querySelector("#registrationForm");
-
 let nameInput = document.querySelector("#name");
 let emailInput = document.querySelector("#email");
 let passwordInput = document.querySelector("#password");
-
 let nameError = document.querySelector("#nameError");
 let emailError = document.querySelector("#emailError");
 let passwordError = document.querySelector("#passwordError");
-
 let successMessage = document.querySelector("#successMessage");
 
 form.addEventListener("submit", function(event) {
@@ -56,4 +53,5 @@ form.addEventListener("submit", function(event) {
         successMessage.textContent = "Регистрация успешна";
         form.reset();
     }
+
 });

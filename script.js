@@ -11,17 +11,14 @@ form.addEventListener("submit", function(event) {
     
     event.preventDefault();
     
-    
     let nameValue = nameInput.value.trim();
     let emailValue = emailInput.value.trim();
     let passwordValue = passwordInput.value.trim();
-    
    
     nameError.textContent = "";
     emailError.textContent = "";
     passwordError.textContent = "";
     successMessage.textContent = "";
-    
     
     let hasErrors = false;
     
